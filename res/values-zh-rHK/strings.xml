@@ -21,7 +21,9 @@
     <string name="settings_entry_summary_off">關閉</string>
     <string name="setting_enabled_title">使用 Active Edge</string>
     <string name="setting_sensitivity_title">靈敏度</string>
+    <string name="setting_screen_off_blocked_summary">已被目前動作阻擋</string>
     <string name="action_camera_name">開啟相機</string>
+    <string name="action_power_menu_name">開啟電源選單</string>
     <string name="action_flashlight_name">開啟/關閉閃光燈</string>
     <string name="action_screen_name">開啟/關閉螢幕</string>
 </resources>
